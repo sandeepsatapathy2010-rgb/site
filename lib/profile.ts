@@ -243,4 +243,5 @@ export const nav = [
   { href: "/about", label: "About" },
   { href: "/journey", label: "Journey" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/twin", label: "Twin" },
 ] as const;

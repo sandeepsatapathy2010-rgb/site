@@ -153,6 +153,14 @@ a {
   box-shadow: 0 0 0 1px var(--lime), 0 12px 40px var(--lime-glow);
 }
 
+.btn-primary:disabled,
+.btn-ghost:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+  box-shadow: none;
+}
+
 .btn-ghost {
   display: inline-flex;
   align-items: center;

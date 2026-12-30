@@ -40,6 +40,9 @@ export default function Home() {
                 <Link href="/portfolio" className="btn-ghost">
                   Portfolio
                 </Link>
+                <Link href="/twin" className="btn-ghost">
+                  Ask the twin
+                </Link>
               </div>
             </div>
           </div>
